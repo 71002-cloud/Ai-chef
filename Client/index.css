@@ -115,3 +115,8 @@ ul.ingredients-list > li {
 .suggested-recipe-container ul li, .suggested-recipe-container ol li {
     margin-bottom: 8px;
 }
+
+.ingredient-item:hover {
+    cursor: pointer;
+    text-decoration: line-through;
+}

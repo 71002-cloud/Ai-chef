@@ -30,6 +30,11 @@ export default function Main() {
         const newIngredient = formData.get("ingredient")
         setIngredients(prevIngredients => [...prevIngredients, newIngredient])
     }
+
+    function removeIngredient(event) {
+        const ingredientToRemove = event.target.id
+        setIngredients(prevIngredients => prevIngredients.filter(ingredient => ingredient !== ingredientToRemove))
+    }
     
     return (
         <main>
@@ -48,6 +53,7 @@ export default function Main() {
                     ref={recipeSection}
                     ingredients={ingredients}
                     getRecipe={getRecipe}
+                    removeIngredient={removeIngredient}
                 />
             }
 

@@ -1,6 +1,8 @@
 export default function IngredientsList(props) {
     const ingredientsListItems = props.ingredients.map(ingredient => (
-        <li key={ingredient}>{ingredient}</li>
+        <li key={ingredient} id={ingredient} onClick={props.removeIngredient} className={"ingredient-item"}>
+            {ingredient}
+        </li>
     ))
     return (
         <section>
